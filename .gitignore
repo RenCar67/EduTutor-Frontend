@@ -47,3 +47,8 @@ Thumbs.db
 # Cache & Local
 .cache/
 .local/
+
+# Variables de entorno locales (nunca se versionan)
+.env
+.env.*
+!.env.example
